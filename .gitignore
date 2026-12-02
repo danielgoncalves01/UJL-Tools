@@ -1,0 +1,10 @@
+# Keep secrets, local configs, and build artifacts out of the public repo
+fetch_addresses.py
+geocode_addresses.py
+keygen.py
+settings.json
+*.csv
+build/
+dist/
+*.spec
+__pycache__/
